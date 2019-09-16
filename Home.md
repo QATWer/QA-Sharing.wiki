@@ -24,15 +24,22 @@
 #### Web
 1.1 如何选择工具或者框架
 1.2 工具篇
-Selenium
-Cucumber
-Jasmine
-Karma/Mocha
-CodeceptJS
-Cypress
+- Selenium
+- Cucumber
+- Jasmine
+- Karma/Mocha
+- CodeceptJS
+- Cypress
 #### Mobile
 
 ### 3 API测试
+#### 3.1 API测试理论篇
+#### 3.2 工具框架实践篇
+- Jmeter
+- Postman
+- Gatling
+- Supertest
+
 ### 4 性能测试
 ### 5 单元测试
 ### 6 安全测试
