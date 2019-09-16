@@ -60,8 +60,7 @@
 
 ## 流程改进和敏捷落地
 ### 敏捷流程
-### 卡片模板（故事卡/技术卡/Defects卡)
-[参考模板](https://github.com/QATWer/QA-Sharing/wiki/%E5%8D%A1%E7%89%87%E6%A8%A1%E6%9D%BF)
+### [卡片模板（故事卡/技术卡/Defects卡)](https://github.com/QATWer/QA-Sharing/wiki/%E5%8D%A1%E7%89%87%E6%A8%A1%E6%9D%BF)
 
 ## 数据分析和线上监控
 ## 团队管理和培训
