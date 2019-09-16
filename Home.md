@@ -38,6 +38,7 @@
 - [Jmeter](https://github.com/QATWer/QA-Sharing/wiki/API%E4%B9%8BJmeter)
 - Postman
 - Gatling
+- RestAssured
 - Supertest
 
 ### 4 性能测试
