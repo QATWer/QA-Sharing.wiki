@@ -1,8 +1,8 @@
-#参考资料
-- 内部  
+# 参考资料
+## 内部  
 1 [API Testing](https://github.com/QATWer/QA-Sharing/blob/master/API%20Testing.pptx)
 
-- 外部  
+## 外部  
 1 https://www.soapui.org/learn/functional-testing/api-testing-101.html  
 2 https://dzone.com/articles/api-testing-and-automation-101-the-essential-guide  
 3 https://www.guru99.com/api-testing.html  
@@ -10,4 +10,10 @@
 5 https://matthewlehner.net/rails-api-testing-guidelines  
 6 https://smartbear.com/learn/api-testing/practical-tips-for-api-security/  
 
-#工具框架选择篇
+# 工具框架选择篇
+| 工具/框架  | 开源/免费 | 语言 | 上手容易度 | 平台
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| Jmeter  | 开源 | 基于 |容易||
+| Postman  | 免费版/企业版  |||
+| SoapUI  | 免费版/企业版  |||
+| Katalon Studio  ||||
