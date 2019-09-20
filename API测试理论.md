@@ -21,15 +21,26 @@
 | SuperTest  ||||
 
 # 框架搭建篇  
-## 测试框架组成
-- 测试执行管理框架(组织测试用例执行，测试报告日志管理) 
-- API处理框架（请求响应）
-- 断言框架
-- Mocking框架
-- CI/CD框架
+##  测试框架组成
+### 1 测试执行管理框架(组织测试用例执行，测试报告日志管理) 
+### 2 API处理框架（请求响应）
+### 3 断言框架
+### 4 Mocking框架： 
+#### Mountebank: JS
+#### WireMock: Java
+#### Sinon: JS
+
+### 5 CI/CD框架
+Jenkins
+CircleCI
+GoCD
 
 ## 项目可采取的框架搭建  
+### 1 工具
 1 Postman + Newman + Jenkins  
 2 Jmeter + Jenkins  
-3 RestAssured  
-4 Jest + SuperTest + Jenkins  
+
+### 2 框架
+1 RestAssured  
+2 Jest + SuperTest + Jenkins 
+3 Mocha + SuperTest + Jenkins
