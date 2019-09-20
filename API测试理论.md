@@ -17,7 +17,7 @@
 | Postman  | 免费版/企业版  |||||||
 | SoapUI  | 免费版/企业版  |||||||
 | Katalon Studio  ||||||||
-| RestAssured  ||||||||
+| RestAssured  |开源|Java|难||容易|支持||
 | SuperTest  ||||
 | Cypress  ||||
 | CodeceptJS  ||||
@@ -26,13 +26,11 @@
 ##  测试框架组成
 ### 1 测试执行管理框架(组织测试用例执行，测试报告日志管理) 
 #### 1.1 JS
-Jest
-Mocha
+Jest / Mocha
 #### 1.2 Java
 JUnit
 #### 1.3 Python
-unitest
-pytest
+unitest / pytest
 #### Report
 Allure: can be applied for languages: https://docs.qameta.io/allure/#_installing_a_commandline
 
@@ -52,8 +50,7 @@ Gatling
 Chai
 #### 3.2 Java
 #### 3.3 Python
-1 'pyassert' module
-2 Tavern
+'pyassert' module
 
 ### 4 Server Mocking框架 
 #### 4.1 JS
