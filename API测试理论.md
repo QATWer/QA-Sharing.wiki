@@ -11,16 +11,16 @@
 6 https://smartbear.com/learn/api-testing/practical-tips-for-api-security/  
 
 # 工具框架选择篇
-| 工具/框架  | 开源/免费 | 语言 | 上手容易度 | 支持类型 | CI/CD | BDD | Mocking | 其他 |
+| 工具/框架  | 开源/免费 | 语言 | 上手容易度 | CI/CD | BDD | Mocking | 其他 |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Jmeter  | 开源 | 基于 |容易||||||
-| Postman  | 免费版/企业版  |||||||
-| SoapUI  | 免费版/企业版  |||||||
-| Katalon Studio  ||||||||
-| RestAssured  |开源|Java|难||容易|支持||
-| SuperTest  ||||
-| Cypress  ||||
-| CodeceptJS  ||||
+| Jmeter  | 开源 | 工具,基于Java环境，脚本语言支持Groovy/JS/Scala |容易|支持|不支持||支持录制|
+| Postman  | 免费版/企业版  ||||||
+| SoapUI  | 免费版/企业版  ||||||
+| Katalon Studio  |||||||
+| RestAssured  |开源|Java|难||容易|支持|
+| SuperTest  |||
+| Cypress  |||
+| CodeceptJS  |||
 
 # 框架搭建篇  
 ##  测试框架组成
