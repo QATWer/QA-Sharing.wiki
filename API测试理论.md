@@ -13,14 +13,14 @@
 # 工具框架选择篇
 | 工具/框架  | 开源/免费 | 语言 | 上手容易度 | CI/CD | BDD | Mocking | 其他 |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | 
-| Jmeter  | 开源 | 工具,脚本语言支持Groovy/JS/Scala|容易|支持|不支持|不推荐使用Mocking|支持录制|
-| Postman  | 免费版/企业版 |工具,脚本语言支持JS|容易|支持|支持|支持|支持Contract测试,API监控,方便写API doc|
-| SoapUI  | 免费版/企业版  |工具|容易|支持|不支持|支持| |
-| Katalon Studio  |||||||
+| Jmeter  | 开源 | 工具,脚本支持Groovy/JS/Scala|容易|支持|不支持|不推荐使用Mocking|支持录制|
+| Postman  | 免费版/企业版 |工具,脚本支持JS|容易|支持|支持|支持|支持Contract测试,API监控,方便写API doc|
+| SoapUI  | 免费版/企业版  |工具|容易|支持|不支持|支持|支持soap&rest |
+| Katalon Studio  |免费版/企业版,脚本支持Groovy/Java|工具, |容易|支持|Not now|支持soap&rest,mobile&ui测试|
 | RestAssured  |开源|Java/Scala|难||容易|支持|
 | SuperTest |开源|JS|难|支持|容易|不支持|
-| Cypress  ||||||||
-| CodeceptJS  ||||||||
+| Cypress  |开源|JS|难|支持|支持|支持||
+| CodeceptJS  |开源|JS|难|支持|支持|不支持||
 
 # 框架搭建篇  
 ##  测试框架组成
@@ -54,16 +54,12 @@ Chai
 
 ### 4 Server Mocking框架 
 #### 4.1 JS
-Mountebank
-Sinon
-Nock
+Mountebank/Sinon/Nock  
 #### 4.2 Java
 WireMock
 
 ### 5 CI/CD框架
-Jenkins
-CircleCI
-GoCD
+Jenkins/CircleCI/GoCD
 
 ## 项目可采取的框架搭建  
 ### 1 工具
