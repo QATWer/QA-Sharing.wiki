@@ -13,8 +13,8 @@
 # 工具框架选择篇
 | 工具/框架  | 开源/免费 | 语言 | 上手容易度 | CI/CD | BDD | Mocking | 其他 |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | 
-| Jmeter  | 开源 | 工具,脚本支持Groovy/JS/Scala|容易|支持|不支持|不推荐使用Mocking|支持录制|
-| Postman  | 免费版/企业版 |工具,脚本支持JS|容易|支持|支持|支持|支持Contract测试,API监控,方便写API doc|
+| Jmeter  | 开源 | 工具,脚本支持Groovy/JS/Scala|容易|不支持|不支持|不推荐使用Mocking|支持录制|
+| Postman  | 免费版/企业版 |工具,脚本支持JS|容易|支持|不支持|支持|支持Contract测试,API监控,方便写API doc|
 | SoapUI  | 免费版/企业版  |工具|容易|支持|不支持|支持|支持soap&rest |
 | Katalon Studio  |免费版/企业版,脚本支持Groovy/Java|工具, |容易|支持|Not now|支持soap&rest,mobile&ui测试|
 | RestAssured  |开源|Java/Scala|难|支持|容易|支持|
