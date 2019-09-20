@@ -17,10 +17,12 @@
 | Postman  | 免费版/企业版 |工具,脚本支持JS|容易|支持|不支持|支持|支持Contract测试,API监控,方便写API doc|
 | SoapUI  | 免费版/企业版  |工具|容易|支持|不支持|支持|支持soap&rest |
 | Katalon Studio  |免费版/企业版,脚本支持Groovy/Java|工具, |容易|支持|Not now|支持soap&rest,mobile&ui测试|
-| RestAssured  |开源|Java/Scala|难|支持|容易|支持|
+| RestAssured  |开源|Java/Scala|难|支持|支持|支持|
+| Karate       |开源|Java|难|支持|支持|支持|支持soap&rest&websocket,性能测试|
 | SuperTest |开源|JS|难|支持|容易|不支持|
 | Cypress  |开源|JS|难|支持|支持|支持||
-| CodeceptJS  |开源|JS|难|支持|支持|不支持||
+| CodeceptJS  |开源|JS|难|支持|不支持|不支持||
+| Gatling  |开源|Scala|难|支持|不支持|不支持||
 
 # 框架搭建篇  
 ##  测试框架组成
@@ -72,7 +74,8 @@ Jenkins/CircleCI/GoCD
 2 Mocha + SuperTest + Jenkins 
 
 #### 2.2 Java
-1 RestAssured   
+1 RestAssured 
+2 Karate  
 
 #### 2.3 Python
 1 pytest + Tavern
