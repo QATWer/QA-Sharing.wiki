@@ -19,16 +19,49 @@
 | Katalon Studio  ||||||||
 | RestAssured  ||||||||
 | SuperTest  ||||
+| Cypress  ||||
+| CodeceptJS  ||||
 
 # 框架搭建篇  
 ##  测试框架组成
 ### 1 测试执行管理框架(组织测试用例执行，测试报告日志管理) 
+#### 1.1 JS
+Jest
+Mocha
+#### 1.2 Java
+JUnit
+#### 1.3 Python
+unitest
+pytest
+#### Report
+Allure: can be applied for languages: https://docs.qameta.io/allure/#_installing_a_commandline
+
 ### 2 API处理框架（请求响应）
+#### 2.1 JS
+SuperTest
+#### 2.2 Java
+RestAssured
+#### 2.3 Python
+'requests' module
+Tavern
+#### 2.4 Scala
+Gatling
+
 ### 3 断言框架
-### 4 Mocking框架： 
-#### Mountebank: JS
-#### WireMock: Java
-#### Sinon: JS
+#### 3.1 JS
+Chai
+#### 3.2 Java
+#### 3.3 Python
+1 'pyassert' module
+2 Tavern
+
+### 4 Server Mocking框架 
+#### 4.1 JS
+Mountebank
+Sinon
+Nock
+#### 4.2 Java
+WireMock
 
 ### 5 CI/CD框架
 Jenkins
@@ -41,6 +74,14 @@ GoCD
 2 Jmeter + Jenkins  
 
 ### 2 框架
-1 RestAssured  
-2 Jest + SuperTest + Jenkins 
-3 Mocha + SuperTest + Jenkins
+#### 2.1 JS
+1 Jest + SuperTest + Jenkins   
+2 Mocha + SuperTest + Jenkins 
+
+#### 2.2 Java
+1 RestAssured   
+
+#### 2.3 Python
+1 pytest + Tavern
+2 unittest
+ 
