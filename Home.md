@@ -21,16 +21,18 @@
 #### 自动化测试框架设计
 
 ### 2 UI自动化
-#### Web
-1.1 如何选择工具或者框架
-1.2 工具篇
-- Selenium
-- Cucumber
-- Jasmine
-- Karma/Mocha
-- CodeceptJS
-- Cypress
-#### Mobile
+#### 2.1 UI测试理论篇
+#### 2.2 工具框架实践篇
+##### Web
+Selenium    
+Cypress  
+TestCafe  
+CodeceptJS  
+Protractor   
+
+##### Mobile
+Appium  
+RobertFramework  
 
 ### 3 API测试
 #### [3.1 API测试理论篇](https://github.com/QATWer/QA-Sharing/wiki/API%E6%B5%8B%E8%AF%95%E7%90%86%E8%AE%BA)
@@ -42,8 +44,16 @@
 - Supertest
 
 ### 4 性能测试
+#### 4.1 性能测试理论篇
+#### 4.2 工具框架实践篇
+
 ### 5 单元测试
+#### 5.1 单元测试理论篇
+#### 5.2 工具框架实践篇
+
 ### 6 安全测试
+#### 6.1 安全测试理论篇
+#### 6.2 工具框架实践篇
 
 ## 测试类型
 ### 数据测试
@@ -67,12 +77,15 @@
 ## 团队管理和培训
 
 ## 持续集成和交付
+
 ## 测试技术
 ### 数据库
 ### Git
 ### Docker
 ### Linux命令
 ### 网络
+
+## 个人感悟
 
 ## 如何编辑
 ## 1 如何编辑Guide?
