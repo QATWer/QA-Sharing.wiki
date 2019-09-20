@@ -38,8 +38,8 @@ RobertFramework
 #### [3.1 API测试理论篇](https://github.com/QATWer/QA-Sharing/wiki/API%E6%B5%8B%E8%AF%95%E7%90%86%E8%AE%BA)
 #### 3.2 工具框架实践篇
 - [Jmeter](https://github.com/QATWer/QA-Sharing/wiki/API%E6%A1%86%E6%9E%B6%E6%90%AD%E5%BB%BA%E4%B9%8BJmeter)
-- Postman
-- Gatling
+- [Postman](https://github.com/QATWer/QA-Sharing/wiki/API%E6%A1%86%E6%9E%B6%E6%90%AD%E5%BB%BA%E4%B9%8BPostman)
+- [Gatling](https://github.com/QATWer/QA-Sharing/wiki/API%E6%A1%86%E6%9E%B6%E6%90%AD%E5%BB%BA%E4%B9%8BGalting)
 - RestAssured
 - Supertest
 
