@@ -56,43 +56,40 @@ RobertFramework
 #### 6.2 工具框架实践篇
 
 ## 测试类型
-### 数据测试
-### AI测试
-### 区块链测试
-### Mobile测试
-### Web测试
+### 1 数据测试
+### 2 AI测试
+### 3 区块链测试
+### 4 Mobile测试
+### 5 Web测试
 
 ## 测试管理
-### 敏捷测试策略
-### 测试计划和测试报告
-### 需求管理
-### 测试用例设计管理
-### Defects管理
+### 1 敏捷测试策略
+### 2 测试计划和测试报告
+### 3 需求管理
+### 4 测试用例设计管理
+### 5 Defects管理
 
 ## 流程改进和敏捷落地
-### 敏捷流程
-### [卡片模板（故事卡/技术卡/Defects卡)](https://github.com/QATWer/QA-Sharing/wiki/%E5%8D%A1%E7%89%87%E6%A8%A1%E6%9D%BF)
-
+### 1 敏捷流程实践
+### 2 持续集成和交付
+### 3 [卡片模板（故事卡/技术卡/Defects卡)](https://github.com/QATWer/QA-Sharing/wiki/%E5%8D%A1%E7%89%87%E6%A8%A1%E6%9D%BF)
 
 ## QA In Production
-### 线上QA实践
+### 1 线上QA实践
 [参考资料1](http://insights.thoughtworkers.org/qa-in-production-practice/)  
 [参考资料2](https://martinfowler.com/articles/qa-in-production.html)
-### 用户数据分析
-### 日志分析
-### [线上事故处理流程](https://github.com/QATWer/QA-Sharing/wiki/%E7%BA%BF%E4%B8%8A%E4%BA%8B%E6%95%85%E5%BA%94%E6%80%A5%E5%A4%84%E7%90%86%E6%B5%81%E7%A8%8B)
-
-## 团队管理和培训
-
-## 持续集成和交付
+### 2 用户数据分析
+### 3 日志分析
+### 4 [线上事故处理流程](https://github.com/QATWer/QA-Sharing/wiki/%E7%BA%BF%E4%B8%8A%E4%BA%8B%E6%95%85%E5%BA%94%E6%80%A5%E5%A4%84%E7%90%86%E6%B5%81%E7%A8%8B)
 
 ## 测试技术
-### 数据库
-### Git
-### Docker
-### Linux命令
-### 网络
+### 1 数据库
+### 2 Git
+### 3 Docker
+### 4 Linux命令
+### 5 网络
 
+## 团队管理和培训
 ## 公司资源
 
 ## 如何编辑
