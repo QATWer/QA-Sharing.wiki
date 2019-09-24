@@ -90,7 +90,11 @@ RobertFramework
 ### 5 网络
 
 ## 团队管理和培训
+
 ## 公司资源
+### [Onboarding](https://drive.google.com/drive/folders/0B-bcoHbY3N0FdUZvMmZmMVZWbms)
+### [洞见](http://insights.thoughtworkers.org/category/software-testing/)
+### [技术雷达](https://www.thoughtworks.com/radar)
 
 ## 如何编辑
 ## 1 如何编辑Guide?
